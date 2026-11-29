@@ -13,12 +13,16 @@ what they were doing. It is stack-agnostic and AI-host-agnostic, with optional
 Claude Code-native conveniences. It installs into **any** repository.
 
 It is distilled from a real, shipped production system that ran a multi-agent team
-— architect, developer, designer, business, comms — in parallel for ~80 deploy
-rounds and 226 archived tasks, with a numbered process-miss log of 121 entries.
+— architect, developer, designer, business, comms — in parallel since February 2026:
+79 release tags and a numbered process-miss log of 194 entries (#7–#202).
 Every rule earned its place through a documented miss. The protocol grades its own
 claims honestly: what production validated, what it discarded, and why —
-**249 claims accepted, 43 falsified and published as falsified**, counted by a
-re-runnable script against a pinned commit.
+**531 claims accepted, 135 falsified and published as falsified** (lower bound;
+August 2026: 249 / 43), counted by a re-runnable script against a pinned commit
+(`09499dcd3`, 2026-11-29). The same author now runs ADP on eight repositories;
+across all eight the floor is 766 accepted and 135 falsified. Only the source
+system keeps a miss ledger, so the others' zero falsified is a recording gap,
+not a clean record.
 
 ## Repository layout
 
